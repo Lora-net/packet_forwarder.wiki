@@ -31,5 +31,5 @@ Edit `global_conf.json` and `local_conf.json` to the right setting.
 
 ## Run
     cd ~/lora/exec/
-    sudo ./gps_pkt_fwd
+    sudo ./gps_pkt_fwd   // Run gps_pkt_fwd as superuser is needed
 
