@@ -5,6 +5,7 @@
     cd ~
     wget http://libmpsse.googlecode.com/files/libmpsse-1.3.tar.gz
     tar zxvf libmpsse-1.3.tar.gz
+    cd libmpsse-1.3/src
     ./configure --prefix=/usr --disable-python
     make
     sudo make install
