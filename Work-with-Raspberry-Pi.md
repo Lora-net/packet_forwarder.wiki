@@ -17,6 +17,7 @@
     git clone https://github.com/Lora-net/packet_forwarder.git
 ## Choose right board
 Edit lora_gateway/libloragw/library.cfg to choose right chip and right board.
+For example `CFG_CHIP= sx1301` `CFG_RADIO= sx1255` `CFG_BAND= full`
 ## Compile
     # compile low level lib
     cd ~/lora/lora_gateway/libloragw
