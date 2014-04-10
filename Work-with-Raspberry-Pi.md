@@ -11,7 +11,7 @@
     sudo make install
 
 ## Get source 
-    mkdir ~/lora && && cd ~/lora
+    mkdir ~/lora && cd ~/lora
     mkdir exec
     git clone https://github.com/Lora-net/lora_gateway.git
     git clone https://github.com/Lora-net/packet_forwarder.git
@@ -36,3 +36,5 @@ Edit `global_conf.json` and `local_conf.json` to the right setting.
     cd ~/lora/exec/
     sudo ./gps_pkt_fwd   // Run gps_pkt_fwd as superuser is needed
 
+## Non-root Access
+    sudo cp ~/lora/lora_gateway/libloragw/99-
