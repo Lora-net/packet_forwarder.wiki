@@ -93,3 +93,12 @@ Several versions of global_conf.json are provided to match with either the GW re
 So depending on the board you are using, replace the global_conf.json file with:
 * basic_pkt_fwd/cfg/global_conf.json.PCB_E336.EU868 for GW v1.5
 * basic_pkt_fwd/cfg/global_conf.json.PCB_E286.EU868 for GW v1.0
+
+#### Update the server address to your network server
+Set the server_address field of the global_conf.json file to the IP address or hostname of your LoRa Network Server.
+
+#### Run the packet forwarder
+
+`cd ~/packet_forwarder/basic_pkt_fwd`
+
+`./basic_pkt_fwd`
