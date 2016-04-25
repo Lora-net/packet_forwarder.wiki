@@ -18,3 +18,12 @@ Note: lora_gateway and packet_forwarder are compatible with the two Semtech GW L
 Please also note that the default configuration file “global_conf.json”, is given as an example (based on Semtech IoT starter kit reference design i.e. without FPGA) and may need to be adapted according to your design.
 The configuration file to be used for “GW LoRa EU v1.5 reference design” is located in [PATH]/packet_forwarder/[*]_pkt_fwd/cfg/global_conf.json.PCB_E336.EU868
  
+## SPI connection
+
+Raspberry Pi connector <-> J100_PC_HOST GW ref design v1.5 connector
+* MOSI (Pin19) <-> MOSI_PC_HOST (Pin 2)
+* MISO (Pin 21) <-> MISO_PC_HOST (Pin 3)
+* SCLK (Pin 23) <-> SCK_PC_HOST (Pin 4)
+* CE0 (Pin 24) <-> CSN_PC_HOST (Pin 1)
+* GND (Pin 25) <-> GND (Pin 5)
+
