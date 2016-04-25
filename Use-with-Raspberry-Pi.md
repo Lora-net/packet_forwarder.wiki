@@ -27,3 +27,21 @@ Raspberry Pi connector <-> J100_PC_HOST GW ref design v1.5 connector
 * CE0 (Pin 24) <-> CSN_PC_HOST (Pin 1)
 * GND (Pin 25) <-> GND (Pin 5)
 
+## Software installation
+
+Download a Raspbian image to be installed on Raspberry Pi's SD card, for example the "Raspbian Jessie Lite" that can be found here:
+https://www.raspberrypi.org/downloads/raspbian/
+
+Refer to following guide to setup your SD card with the downloaded image:
+https://www.raspberrypi.org/documentation/installation/installing-images/
+
+* format the SD card: https://www.sdcard.org/downloads/formatter_4/
+* write the image previously downloaded on the SD card: https://sourceforge.net/projects/win32diskimager/
+
+## Connect to the Raspberry Pi host
+
+Once the SD card is flashed, insert it in the Raspberry Pi and choose a way to login Raspberry Pi:
+•	HDMI monitor and USB keyboard
+•	UART terminal (thanks to an extra USB2Serial tool)
+•	SSH client through LAN connection
+
