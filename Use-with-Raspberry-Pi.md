@@ -79,3 +79,17 @@ The Raspberry Pi needs to have a working internet access, either through its eth
 `cd ~/packet_forwarder`
 
 `make all`
+
+## Run the "basic" Packet Forwarder
+
+Before launching the packet forwarder, there are few parameters to be set in the associated configuration files, global_conf.json and local_conf.json.
+
+#### Update the "gateway_ID":
+The gateway ID is a unique identifier to identify a gateway on a server. It can be for example a EUI-64 converted from the 48-bits MAC address.
+Edit the local_conf.json file and change the default "gateway_ID field" by the EUI-64 you want to assign to your gateway.
+
+#### Use the proper flavour of global_conf.json:
+Several versions of global_conf.json are provided to match with either the GW ref design 1.0 or 1.5.
+So depending on the board you are using, replace the global_conf.json file with:
+* basic_pkt_fwd/cfg/global_conf.json.PCB_E336.EU868 for GW v1.5
+* basic_pkt_fwd/cfg/global_conf.json.PCB_E286.EU868 for GW v1.0
