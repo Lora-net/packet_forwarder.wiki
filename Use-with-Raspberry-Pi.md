@@ -5,7 +5,7 @@ Use an external 5.0V (>1A) to supply GW reference design power supply, do not us
 
 For basic testing, the utilities provided on the lora_gateway repository ([https://github.com/Lora-net](https://github.com/Lora-net)) will do the job (pkt_logger, util_tx_test, etc....):
  
-1. **lora_gateway**, SX1301 control library source code, under https://github.com/Lora-net/lora_gateway
+1. **lora_gateway**, SX1301 driver library source code, under https://github.com/Lora-net/lora_gateway
     This source code has been adapted to use the Raspberry Pi hardware SPI. Please refer to the readme.md file which is in the lora_gateway directory to get details about how to use it.
 
 2. **packet_forwarder**, gateway application source code, under https://github.com/Lora-net/packet_forwarder
