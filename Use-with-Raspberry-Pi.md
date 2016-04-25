@@ -1,5 +1,5 @@
 The Semtech LoRa GW reference design has been tested with a Raspberry Pi 2:
-[The Semtech LoRa GW reference design has been tested with a Raspberry Pi 2: https://www.raspberrypi.org/products/raspberry-pi-2-model-b](The Semtech LoRa GW reference design has been tested with a Raspberry Pi 2: https://www.raspberrypi.org/products/raspberry-pi-2-model-b)
+https://www.raspberrypi.org/products/raspberry-pi-2-model-b
 
 Use an external 5.0V (>1A) to supply GW reference design power supply, do not use the 5.0V supply from Raspberry Pi board.
 
