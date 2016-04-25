@@ -63,3 +63,19 @@ The system will reboot. When it comes back up, log in and enter the following co
 The Pi should respond with
 `/dev/spidev0.0  /dev/spidev0.1`
 
+## Get the latest software for Semtech (SX1301 driver/HAL and Packet Forwarder)
+
+The Raspberry Pi needs to have a working internet access, either through its ethernet port, or through a WiFi dongle.
+
+* SX1301 driver/HAL: git clone https://github.com/Lora-net/lora_gateway.git
+* Packet Forwarder: git clone https://github.com/Lora-net/packet_forwarder.git
+
+## Compile SX1301 driver/HAL and Packet Forwarder
+
+`cd ~/lora_gateway`
+
+`make all`
+
+`cd ~/packet_forwarder`
+
+`make all`
