@@ -5,11 +5,11 @@ Use an external 5.0V (>1A) to supply GW reference design power supply, do not us
 
 For basic testing, the utilities provided on the lora_gateway repository (https://github.com/Lora-net/lora_gateway) will do the job (pkt_logger, util_tx_test, etc....):
  
-1. **lora_gateway**: SX1301 driver library source code, under https://github.com/Lora-net/lora_gateway
+1. **lora_gateway**: SX1301 driver library source code (https://github.com/Lora-net/lora_gateway)
 
     This source code has been adapted to use the Raspberry Pi hardware SPI. Please refer to the readme.md file which is in the lora_gateway directory to get details about how to use it.
 
-2. **packet_forwarder**: Gateway application source code, under https://github.com/Lora-net/packet_forwarder
+2. **packet_forwarder**: Gateway application source code (https://github.com/Lora-net/packet_forwarder)
 
     A LoRa packet forwarder is a program that forwards RF packets received by the SX1301 concentrator to a server through an IP/UDP link (uplinks), and emits RF packets that are sent by the server (downlinks). Please refer to the readme.md file which is in the packet_forwarder directory to get details about how to use it.
 
