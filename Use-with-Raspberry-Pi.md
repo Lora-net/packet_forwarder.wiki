@@ -42,7 +42,7 @@ https://www.raspberrypi.org/documentation/installation/installing-images/
 
 Once the SD card is flashed, insert it in the Raspberry Pi and choose a way to login Raspberry Pi:
 * HDMI monitor and USB keyboard directly plugged on the RPi
-* UART terminal (thanks to an extra USB2Serial tool)
+* UART terminal (using a USB to TTL serial cable)
 * SSH client through LAN connection
 
 ## Enable SPI driver on Raspberry Pi
