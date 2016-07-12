@@ -89,16 +89,16 @@ The gateway ID is a unique identifier to identify a gateway on a server. It can 
 Edit the local_conf.json file and change the default "gateway_ID field" by the EUI-64 you want to assign to your gateway.
 
 #### Use the proper flavour of global_conf.json:
-Several versions of global_conf.json are provided to match with either the GW ref design 1.0 or 1.5.
+Several versions of global_conf.json are provided to match with either the GW ref design 1.0 or 1.5, and to describe the desired packet forwarder flavour (basic, gps, beacon).
 So depending on the board you are using, replace the global_conf.json file with:
-* basic_pkt_fwd/cfg/global_conf.json.PCB_E336.EU868 for GW v1.5
-* basic_pkt_fwd/cfg/global_conf.json.PCB_E286.EU868 for GW v1.0
+* lora_pkt_fwd/cfg/global_conf.json.PCB_E336.EU868.basic for a basic packet forwarder on GW v1.5
+* lora_pkt_fwd/cfg/global_conf.json.PCB_E286.EU868.beacon for gps+beacon packet forwarder on GW v1.0
 
 #### Update the server address to your network server
 Set the server_address field of the global_conf.json file to the IP address or hostname of your LoRa Network Server.
 
 #### Run the packet forwarder
 
-`cd ~/packet_forwarder/basic_pkt_fwd`
+`cd ~/packet_forwarder/lora_pkt_fwd`
 
-`./basic_pkt_fwd`
+`./lora_pkt_fwd`
