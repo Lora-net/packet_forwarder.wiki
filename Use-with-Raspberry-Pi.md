@@ -67,8 +67,12 @@ The Pi should respond with
 
 The Raspberry Pi needs to have a working internet access, either through its ethernet port, or through a WiFi dongle.
 
-* SX1301 driver/HAL: git clone https://github.com/Lora-net/lora_gateway.git
-* Packet Forwarder: git clone https://github.com/Lora-net/packet_forwarder.git
+* SX1301 driver/HAL:
+
+`git clone https://github.com/Lora-net/lora_gateway.git`
+* Packet Forwarder:
+
+`git clone https://github.com/Lora-net/packet_forwarder.git`
 
 ## Compile SX1301 driver/HAL and Packet Forwarder
 
